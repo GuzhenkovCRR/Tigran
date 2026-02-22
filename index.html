@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <!-- ПОМЕНЯТЬ НАЗВАНИЕ ВКЛАДКИ БРАУЗЕРА -->
+  <title>Крутой сайт)</title>
+
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <!-- ШАПКА САЙТА -->
+    <header class="header">
+      <!-- ПОМЕНЯТЬ НАЗВАНИЕ САЙТА/ЛОГОТИП -->
+      <h1 class="logo">МОЙ САЙТ</h1>
+
+      <!-- ПЕРЕПИСАТЬ ТЕКСТ ССЫЛОК МЕНЮ ПОД СЕБЯ -->
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contact">Контакт</a>
+      </nav>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+    <section class="hero">
+      <!-- ПОМЕНЯТЬ ЗАГОЛОВОК -->
+      <h2>Привет,как дела?</h2>
+
+      <!-- ПОМЕНЯТЬ ОПИСАНИЕ ПОД ЗАГОЛОВКОМ -->
+      <p>Это мой второй сайт, посмотри на него!)</p>
+
+      <!-- КНОПКИ МОЖНО ОСТАВИТЬ, НО ТОЖЕ МОЖНО ПОМЕНЯТЬ -->
+      <button class="btn" id="heroButton">Кликни на меня:)</button>
+
+      <!-- ПОМЕНЯТЬ ТЕКСТ СООБЩЕНИЯ -->
+      <div id="message" class="message hidden">
+        Красавчик
+      </div>
+    </section>
+
+    <!-- БЛОК "О ПРОЕКТЕ / ОБО МНЕ" -->
+    <section class="about" id="about">
+      <!-- ИЗМЕНИТЬ ЗАГОЛОВОК (например: "Обо мне") -->
+      <h2>О сайте</h2>
+
+      <!-- НАПИСАТЬ 1–2 СВОИХ ПРЕДЛОЖЕНИЯ -->
+      <p>Об этом сайте:</p>
+
+      <!-- ЗАМЕНИТЬ ПУНКТЫ СПИСКА НА СВОИ (игры, хобби и т.п.) -->
+      <ul>
+        <li>Это просто прикольный сайт</li>
+        <li>Ты можешь потапать а кнопку)</li>
+        <li>Крутой дизайн</li>
+      </ul>
+    </section>
+
+    <!-- СЧЕТЧИК КЛИКОВ -->
+    <section class="counter" id="projects">
+      <h2>Просто счетчик кликов.</h2>
+      <div class="counter-display">
+        <span id="count">0</span>
+      </div>
+      <div class="counter-buttons">
+        <button class="btn" id="plusBtn">Кликнуть!</button>
+        <button class="btn btn-danger" id="resetBtn">Сбросить:/</button>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ / ФОРМА ПРИВЕТСТВИЯ -->
+    <footer class="footer" id="contact">
+      <h2>Как тебя зовут?)</h2>
+      <input type="text" id="nameInput" placeholder="Введи свое имя">
+      <button class="btn" id="greetBtn">Просто введи свое имя.</button>
+      <div id="greeting" class="greeting hidden"></div>
+    </footer>
+  </div>
+   <script src="script.js"></script>
+
+</body>
+
+</html>
